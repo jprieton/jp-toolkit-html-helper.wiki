@@ -15,7 +15,6 @@ Nearly all of the methods in this class allow setting additional attributes for 
 The code for generating a tag looks like the following:
 
 ```php
-// Load the namespace
 use JPToolkit\HtmlHelper\Form;
 
 $attributes   = [
@@ -113,7 +112,7 @@ Form::label( string $content, array $attributes = [ ] )
 ```
 
 **`$content`** _(string) (Optional)_ <br>
-The content to be enclosed between the start and end tags. This parameter is escaped using [esc_textarea()](https://developer.wordpress.org/reference/functions/esc_textarea/).
+The content to be enclosed between the start and end tags. 
 
 **`$attributes`** _(array|string) (Optional)_ <br>
 Associative array of attributes with name-value pairs. These will be rendered as HTML attributes of the resulting tag. 
@@ -152,7 +151,7 @@ Form::options( array|string $options, string $selected = '' )
 **`$options`** _(array|string) (Required)_ <br>
 An array with elements to list as `option`  sets. Nested arrays are allowed, in this case the `option` tags will be grouped in `optgroup`. The available shorthands are `weekdays` and `months`  and you can add your own shorthands.
 
-**`$selected` _(string) (Optional)_ <br>
+**`$selected`** _(string) (Optional)_ <br>
 Value to check in the array to mark as `selected`, this value is compared with the key of array.
 
 **return** _(string)_ <br>
