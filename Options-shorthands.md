@@ -2,7 +2,7 @@
 
 <br>
 
-This is the method to allow to [Form::options()](https://github.com/jprieton/jpwp-toolkit/wiki/Form-class#formoptions) method to add a shorthand to options. In this example add a shorthand to fill a select with several colors options.
+This is the method to allow to [Form::options()](https://github.com/jprieton/jpwp-toolkit/wiki/Form-class#formoptions) method to add a shorthand to options. In this example add a shorthand named `colors` to fill a select with several colors options.
 
 ## Using a class (recomended)
 
@@ -55,7 +55,6 @@ class OptionsColorsHandler implements InterfaceOptionsHandler {
 In your `functions.php`
 
 ```php
-// Is assumed that is included the class file
 function add_form_options_handler() {
    new OptionsColorsHandler();
 }
@@ -65,19 +64,53 @@ add_action( 'init', 'add_form_options_handler' );
 ## Using a filter
 
 ```php
+function add_form_options_color_handler( $handler ) {
+  // Check if isn't string or isn't our handler, then do nothing
+  if ( !is_string( $handler ) || $handler != 'colors' ) {
+    return $handler;
+  }
 
+  // Fill the option array
+  $colors = [
+      '#FFFFFF' => __( 'White', 'your-textdomain' ),
+      '#808080' => __( 'Gray', 'your-textdomain' ),
+      '#000000' => __( 'Black', 'your-textdomain' ),
+      '#FF0000' => __( 'Red', 'your-textdomain' ),
+      '#FFFF00' => __( 'Yellow', 'your-textdomain' ),
+      '#008000' => __( 'Green', 'your-textdomain' ),
+      '#0000FF' => __( 'Blue', 'your-textdomain' ),
+  ];
+
+  // Return the options
+  return $colors;
+}
+
+// Add filter
+add_filter( 'jp_toolkit_html_helper_form_options', 'add_form_options_color_handler' );
 ```
 
+## Usage
 
-
-
-
-In your template
+In both cases, filter or class, you can use in your template
 
 ```php
 use JPToolkit\HtmlHelper\Form;
-
+...
 echo Form::select( 'colors' );
+```
+
+This outputs
+
+```html
+<select>
+  <option value="#FFFFFF">White</option>
+  <option value="#808080">Gray</option>
+  <option value="#000000">Black</option>
+  <option value="#FF0000">Red</option>
+  <option value="#FFFF00">Yellow</option>
+  <option value="#008000">Green</option>
+  <option value="#0000FF">Blue</option>
+</select>
 ```
 
 
