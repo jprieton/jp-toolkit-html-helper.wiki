@@ -2,7 +2,7 @@
 
 <br>
 
-The `Html` class is a helper that provides a set of static methods for generating commonly used HTML tags
+The `Html` class is a helper that provides a set of static methods for generating commonly used HTML tags.
 
 Nearly all of the methods in this class allow setting additional attributes for the HTML tags they generate. You can specify, for example, `class`, `style` or `id` for an HTML element using the `$attributes` parameter. See the [`HTML::tag()`](#htmltag) for more details.
 

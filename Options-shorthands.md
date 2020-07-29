@@ -4,7 +4,7 @@
 
 This is the method to allow to [Form::options()](https://github.com/jprieton/jpwp-toolkit/wiki/Form-class#formoptions) method to add a shorthand to options. In this example add a shorthand named `colors` to fill a select with several colors options.
 
-## Using a class (recomended)
+## Using a class
 
 Create a class to handle the shorthand
 

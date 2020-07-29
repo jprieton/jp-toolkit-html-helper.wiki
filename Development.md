@@ -46,6 +46,16 @@ php vendor/phpunit/phpunit/phpunit
 
 <br />
 
+## Generate a .POT file
+
+To generate a .POT file to add translations to this plugin run this:
+
+```bash
+wp i18n make-pot .
+```
+
+<br />
+
 ## Create a distribution archive
 
 Previous to generate you need install `wp dist-archive` package command, to do this run:
