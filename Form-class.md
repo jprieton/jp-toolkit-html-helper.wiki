@@ -1,4 +1,4 @@
-> **Important:** This documentation is still under construction, methods and/or properties may be missing  or not fully documented
+> **Important:** This documentation is still under construction, methods and/or properties may be missing or not fully documented
 
 <br>
 
@@ -19,7 +19,7 @@ use JPToolkit\HtmlHelper\Form;
 
 $attributes   = [
     'name'  => 'username',
-    'id'  	=> 'username',
+    'id'    => 'username',
     'value' => '',
     'type'  => 'text'
 ];

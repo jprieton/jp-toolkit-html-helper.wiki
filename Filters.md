@@ -1,8 +1,8 @@
-> **Important:** This documentation is still under construction, some filters may be missing  or not fully documented
+> **Important:** This documentation is still under construction, methods and/or properties may be missing or not fully documented
 
 ## jp_toolkit_html_helper_form_options
 
-This hook filter the content passed to [Form::options()](https://github.com/jprieton/jpwp-toolkit/wiki/Form-class#formoptions) method before construct the HTML elements. Is a quick method to add a shorthand to options.
+This hook filter the content passed to [Form::options()](https://github.com/jprieton/jpwp-toolkit/wiki/Form-class#formoptions) method before construct the HTML elements. Is a quick method to add a shorthand to options. To get more details on how to add your own option shorthand please read [this](https://github.com/jprieton/jp-toolkit-html-helper/wiki/Options-Shorthand).
 
 ```php
 apply_filter('jpwp_toolkit_helpers_form_options', array|string $options );
@@ -22,12 +22,11 @@ The following example the code adds the `colors` shorthand.
 function add_color_options($options) {
     // Always check if $options is your shorthand before process it.
     if ('colors' != $options) {
-        // Isn't 'colors' shorthand, then returns the value unfiltered.
         return $options;
     }
 
     $colors = [
-        '#FFFFFF' => __( 'White', 'textdomain'$options ),
+        '#FFFFFF' => __( 'White', 'textdomain' ),
         '#808080' => __( 'Gray', 'textdomain' ),
         '#000000' => __( 'Black', 'textdomain' ),
         '#FF0000' => __( 'Red', 'textdomain' ),

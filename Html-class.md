@@ -1,4 +1,4 @@
-> **Important:** This documentation is still under construction, methods and/or properties may be missing  or not fully documented
+> **Important:** This documentation is still under construction, methods and/or properties may be missing or not fully documented
 
 <br>
 

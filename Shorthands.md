@@ -1,4 +1,4 @@
-> **Important:** This documentation is still under construction, methods and/or properties may be missing  or not fully documented
+> **Important:** This documentation is still under construction, methods and/or properties may be missing or not fully documented
 
 <br>
 
@@ -6,7 +6,7 @@ Some shorthands are bundled in this plugin, additional params are allowed.
 
 ## Options Shorthands
 
-You can use this shorthands with `Form::select( 'your-shorthand' )` and `Form::options( 'your-shorthand' )`. To know more about these methods and additional params allowed, please read [this](https://github.com/jprieton/jp-toolkit-html-helper/wiki/Form-class), To build your option shorthand please read [this](https://github.com/jprieton/jp-toolkit-html-helper/wiki/Options-Shorthand).
+You can use this shorthands with `Form::select( 'your-shorthand' )` and `Form::options( 'your-shorthand' )`. To know more about these methods and additional params allowed, please read [this](https://github.com/jprieton/jp-toolkit-html-helper/wiki/Form-class). To build your own option shorthand please read [this](https://github.com/jprieton/jp-toolkit-html-helper/wiki/Options-Shorthand).
 
 #### months
 

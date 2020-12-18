@@ -1,10 +1,10 @@
-> **Important:** This documentation is still under construction, methods and/or properties may be missing  or not fully documented
+> **Important:** This documentation is still under construction, methods and/or properties may be missing or not fully documented
 
 <br>
 
 This is the method to allow to [Form::options()](https://github.com/jprieton/jpwp-toolkit/wiki/Form-class#formoptions) method to add a shorthand to options. In this example add a shorthand named `colors` to fill a select with several colors options.
 
-## Using a class
+## Using a class (Recommended)
 
 Create a class to handle the shorthand
 
@@ -25,7 +25,7 @@ class OptionsColorsHandler implements InterfaceOptionsHandler {
   /**
    * The options handler name
    *
-   * @var     string
+   * @var  string
    */
   private $handler = 'colors';
 
@@ -64,8 +64,8 @@ add_action( 'init', 'add_form_options_handler' );
 ## Using a filter
 
 ```php
-function add_form_options_color_handler( $handler ) {
-  // Check if isn't string or isn't our handler, then do nothing
+function add_form_options_colors_handler( $handler ) {
+  // Check if is our handler, otherwise do nothing
   if ( !is_string( $handler ) || $handler != 'colors' ) {
     return $handler;
   }
@@ -86,7 +86,7 @@ function add_form_options_color_handler( $handler ) {
 }
 
 // Add filter
-add_filter( 'jp_toolkit_html_helper_form_options', 'add_form_options_color_handler' );
+add_filter( 'jp_toolkit_html_helper_form_options', 'add_form_options_colors_handler' );
 ```
 
 ## Usage
